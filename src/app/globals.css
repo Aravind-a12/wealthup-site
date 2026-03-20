@@ -1,0 +1,29 @@
+:root {
+  --text-primary: #1c3f6f;
+  --text-secondary: #4b6583;
+  --accent: #4b8ed6;
+  --card-bg: #eff7ff;
+  --card-border: #b7d1eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(130.41deg, #f8fafc 0%, #cfe6f7 64.7%);
+  color: var(--text-primary);
+  font-family: Inter, Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

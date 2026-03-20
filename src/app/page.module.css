@@ -1,0 +1,765 @@
+.page {
+  min-height: 100vh;
+  padding: 2rem 1.5rem 3rem;
+}
+
+.container {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.mainSections {
+  display: flex;
+  flex-direction: column;
+  gap: 2.9rem;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: #5e6874;
+}
+
+.loginButton {
+  border: 1px solid #a8c7e8;
+  background: #e8f3ff;
+  color: #2f5f92;
+  border-radius: 999px;
+  padding: 0.65rem 1.6rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  background: #eaf3fc;
+  color: #667a92;
+  font-size: 0.86rem;
+}
+
+.avatars {
+  display: flex;
+}
+
+.avatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: linear-gradient(135deg, #7fa9d1, #2f5f92);
+}
+
+.avatar + .avatar {
+  margin-left: -8px;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 4rem);
+  line-height: 1.1;
+  max-width: 560px;
+  color: #1e4375;
+}
+
+.titleAccent {
+  color: #4b8ed6;
+}
+
+.subtitle {
+  margin: 0;
+  max-width: 520px;
+  color: #4d6788;
+  font-size: 1.08rem;
+}
+
+.hero > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.goalsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(170px, 1fr));
+  gap: 0.9rem;
+  max-width: 420px;
+}
+
+.goalCard {
+  border: 1px solid var(--card-border);
+  background: var(--card-bg);
+  border-radius: 18px;
+  padding: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 78px;
+}
+
+.goalIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #d9eafb;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.goalIconImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.goalFallback {
+  font-size: 1.35rem;
+}
+
+.goalName {
+  margin: 0;
+  font-size: 1.06rem;
+  color: #274f80;
+  font-weight: 600;
+}
+
+.rightSection {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.calculator {
+  border: 1px solid #aac8e6;
+  background: rgba(229, 242, 255, 0.88);
+  border-radius: 28px;
+  padding: 1.2rem;
+  box-shadow: 0px 4px 24px 10px rgba(74, 144, 226, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.calculatorTitle {
+  margin: 0;
+  text-align: center;
+  color: #2c5b8f;
+  font-size: 1.05rem;
+}
+
+.calcGrid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+}
+
+.sliderLabel {
+  margin: 0;
+  color: #5a7391;
+  font-size: 0.85rem;
+}
+
+.sliderValue {
+  margin: 0;
+  color: #2c5b8f;
+  font-weight: 700;
+}
+
+.slider {
+  width: 100%;
+}
+
+.resultColumn {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.resultCard {
+  border: 1px solid #aec9e4;
+  background: #f5fbff;
+  border-radius: 14px;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  min-width: 138px;
+}
+
+.resultLabel {
+  margin: 0;
+  color: #627a95;
+  font-size: 0.83rem;
+}
+
+.resultValue {
+  margin: 0.3rem 0 0;
+  color: #2a598d;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.cta {
+  width: 100%;
+  border: 1px solid #96b9dc;
+  background: #f2f8ff;
+  color: #2f5f92;
+  border-radius: 999px;
+  padding: 0.65rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.calcGrid > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.carVisualWrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carVisual {
+  width: min(560px, 100%);
+  height: auto;
+  object-fit: contain;
+}
+
+.supporters {
+  border: 1px solid rgba(165, 196, 224, 0.95);
+  border-radius: 20px;
+  background: rgba(174, 207, 234, 0.42);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  padding: 1.35rem 1.5rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.supportersTitle {
+  margin: 0;
+  text-align: center;
+  color: #2f537f;
+  font-weight: 700;
+  font-size: 1.55rem;
+}
+
+.supportersList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(82px, 1fr));
+  gap: 0.25rem;
+  align-items: center;
+}
+
+.supportersList li {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.supporterLogo {
+  width: 100%;
+  max-width: 130px;
+  height: auto;
+  object-fit: contain;
+  filter: contrast(1.03) saturate(0.98);
+}
+
+.supportersList li:nth-child(3) .supporterLogo {
+  max-width: 70px;
+}
+
+.supportersList li:nth-child(4) .supporterLogo {
+  max-width: 110px;
+}
+
+.supportersList li:nth-child(5) .supporterLogo {
+  max-width: 66px;
+}
+
+.supportersList li:nth-child(6) .supporterLogo {
+  max-width: 92px;
+}
+
+.supportersList li img {
+  text-align: center;
+  display: block;
+}
+
+.wealthSection,
+.whySection {
+  display: flex;
+  flex-direction: column;
+  gap: 2.2rem;
+}
+
+.wealthSection {
+  gap: 2.5rem;
+}
+
+.sectionTitle {
+  margin: 0;
+  text-align: center;
+  color: #2f4f77;
+  font-size: clamp(1.9rem, 3vw, 2.95rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.sectionSubtitle {
+  margin: 0;
+  text-align: center;
+  color: #4b6789;
+  max-width: 740px;
+  font-size: 0.96rem;
+  line-height: 1.35;
+  align-self: center;
+}
+
+.optionTabs {
+  display: flex;
+  justify-content: center;
+  gap: 3.9rem;
+  flex-wrap: nowrap;
+  max-width: 900px;
+  align-self: center;
+}
+
+.optionTab {
+  width: 205px;
+  min-height: 94px;
+  border: 1.5px solid #8db2d8;
+  background: rgba(244, 250, 255, 0.93);
+  color: #2f527d;
+  border-radius: 30px;
+  padding: 0.95rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.7rem;
+  box-shadow: 0px 3px 0px rgba(118, 157, 194, 0.9), 0px 8px 20px rgba(63, 110, 160, 0.16);
+  transform: rotate(-20deg) translateY(0px);
+}
+
+.optionTab:nth-child(2) {
+  transform: rotate(-20deg) translateY(0px);
+}
+
+.optionTab:nth-child(3) {
+  transform: rotate(-20deg) translateY(0px);
+}
+
+.optionTab p {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.96rem;
+  line-height: 1.05;
+}
+
+.optionTabIcon {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: #edf5fd;
+  border: 1px solid #99bde0;
+  display: grid;
+  place-items: center;
+  font-size: 1.02rem;
+  flex-shrink: 0;
+}
+
+.optionTabActive {
+  background: #3f6594;
+  color: #f1f7ff;
+  border-color: #3c5f8b;
+  box-shadow: 0px 3px 0px rgba(43, 74, 111, 0.95), 0px 10px 22px rgba(41, 79, 124, 0.3);
+}
+
+.optionTabActive .optionTabIcon {
+  background: #eaf3fc;
+  border-color: #8bb0d6;
+}
+
+.optionDetails {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(180px, 1fr));
+  border: 1px solid #86abd0;
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(199, 223, 244, 0.52);
+  min-height: 196px;
+  max-width: 860px;
+  align-self: center;
+}
+
+.optionDetailCard {
+  padding: 1.35rem 1.2rem 1.15rem;
+}
+
+.optionDetailCard + .optionDetailCard {
+  border-left: 1px solid rgba(141, 180, 218, 0.7);
+}
+
+.optionDetailCard h3 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: #2c507b;
+  font-size: 1rem;
+}
+
+.optionDetailCard h3 span {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #ebf4fd;
+  font-size: 0.9rem;
+}
+
+.optionDetailCard p {
+  margin: 0;
+  color: #355a84;
+  line-height: 1.36;
+  font-size: 0.88rem;
+}
+
+.optionDetailCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.optionDetailCardActive {
+  background: #3f638f;
+}
+
+.optionDetailCardActive h3,
+.optionDetailCardActive p {
+  color: #eff7ff;
+}
+
+.optionDetailCardActive h3 span {
+  background: #dceaf8;
+  color: #2f4f76;
+}
+
+.reasonGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(200px, 1fr));
+  gap: 1.05rem;
+  max-width: 860px;
+  align-self: center;
+}
+
+.reasonCard {
+  border: 1px solid rgba(153, 187, 216, 0.95);
+  background: rgba(206, 226, 243, 0.5);
+  border-radius: 18px;
+  min-height: 285px;
+  padding: 0.9rem;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.reasonPill {
+  margin: 0;
+  border-radius: 14px;
+  background: #4a6d97;
+  color: #f3f8ff;
+  padding: 0.78rem 0.95rem;
+  font-size: 0.99rem;
+  font-weight: 600;
+  box-shadow: 0px 4px 14px rgba(54, 94, 138, 0.24);
+}
+
+.reasonText {
+  margin: 0;
+  color: #3a5f85;
+  line-height: 1.35;
+  font-size: 0.9rem;
+}
+
+.reasonCard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+}
+
+.howSection {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.planBanner {
+  border: 1px solid transparent;
+  border-radius: 20px;
+  padding: 1.55rem 1.65rem;
+  background:
+    linear-gradient(135deg, rgba(74, 144, 226, 0.2) 0%, rgba(234, 244, 251, 1) 100%) padding-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.planBannerText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.planBannerText h3,
+.planBannerText p {
+  margin: 0;
+}
+
+.planBannerText h3 {
+  color: #2d4f79;
+  font-size: 2.5rem;
+  line-height: 1.05;
+}
+
+.planBannerText p {
+  color: #4b6789;
+  font-size: 1.05rem;
+}
+
+.planBannerButton {
+  border: 1px solid #4c77a8;
+  background: linear-gradient(90deg, #4a90e2 0%, #294f7c 100%);
+  color: #f1f7ff;
+  border-radius: 999px;
+  padding: 0.85rem 1.5rem;
+  min-width: 290px;
+  font-size: 1rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+.howHeading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.howHeading h2,
+.howHeading p {
+  margin: 0;
+}
+
+.howHeading h2 {
+  color: #2d4f79;
+  font-size: clamp(2rem, 3.2vw, 3rem);
+}
+
+.howHeading p {
+  color: #4f6b8d;
+  font-size: 1.02rem;
+}
+
+.howCards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.howCard {
+  border: 1px solid transparent;
+  border-radius: 20px;
+  background:
+    linear-gradient(90deg, rgba(248, 250, 252, 1) 0%, rgba(207, 230, 247, 1) 100%) padding-box,
+    linear-gradient(180deg, #294f7c 0%, #f8fafc 60.22%) border-box;
+  padding: 1.45rem;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 1rem;
+}
+
+.howCardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 560px;
+}
+
+.howCardContent h3,
+.howCardContent p {
+  margin: 0;
+}
+
+.howIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 1px solid #6f97bf;
+  background: rgba(193, 220, 242, 0.8);
+  font-size: 1.05rem;
+}
+
+.howCardContent h3 {
+  color: #2f537f;
+  font-size: 1.7rem;
+}
+
+.howCardContent p {
+  color: #355a84;
+  line-height: 1.35;
+  font-size: 1.08rem;
+}
+
+.progressTrack {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.progressTrack span {
+  width: 44px;
+  height: 8px;
+  border-radius: 999px;
+  background: #bfd4e7;
+}
+
+.progressFill {
+  width: 170px !important;
+  background: #3f6796 !important;
+}
+
+.phoneMockup {
+  justify-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.phoneInner {
+  width: 118px;
+  height: 168px;
+  border-radius: 14px;
+  background: #eef4fa;
+  border: 1px solid #9eb9d3;
+  display: grid;
+  place-items: center;
+  color: #355a84;
+  font-weight: 600;
+}
+
+.phoneImage {
+  width: 255px;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 960px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .supportersList {
+    grid-template-columns: repeat(3, minmax(90px, 1fr));
+    gap: 0.85rem;
+  }
+
+  .optionTabs {
+    flex-wrap: wrap;
+    gap: 1.6rem;
+  }
+
+  .optionDetails {
+    grid-template-columns: 1fr;
+  }
+
+  .optionDetailCard + .optionDetailCard {
+    border-left: none;
+    border-top: 1px solid rgba(141, 180, 218, 0.7);
+  }
+
+  .reasonGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .planBanner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .planBannerButton {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .howCard {
+    grid-template-columns: 1fr;
+  }
+
+  .phoneMockup {
+    justify-self: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 1.25rem 1rem 2rem;
+  }
+
+  .calcGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .resultColumn {
+    grid-template-columns: repeat(2, minmax(120px, 1fr));
+  }
+
+  .goalsGrid {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  .supportersList {
+    grid-template-columns: repeat(2, minmax(90px, 1fr));
+  }
+
+  .planBannerText h3 {
+    font-size: 2rem;
+  }
+
+  .howCardContent h3 {
+    font-size: 1.4rem;
+  }
+}
